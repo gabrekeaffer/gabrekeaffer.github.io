@@ -1,0 +1,1024 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>以法为光沁润人心_法治文化传播平台_民法典普法公益活动</title>
+<meta name="description" content="「以法为光 沁润人心」法治文化传播平台，汇集民法典普法宣讲、社区法律咨询、青少年法治教育、法律援助与法律服务资讯，以温暖方式让法律走进日常生活。">
+<meta name="keywords" content="以法为光,沁润人心,法治文化,普法,民法典,法律援助">
+<link rel="canonical" href="https://www.yifawweiguang.org/">
+<style>
+:root{
+  --ink:#132a3a;
+  --ink-2:#22475e;
+  --brand:#0f6f8c;
+  --brand-d:#0a4f66;
+  --accent:#c98a2e;
+  --accent-l:#e8b463;
+  --paper:#f4f8fa;
+  --paper-2:#e6eff4;
+  --line:#cfdfe7;
+  --text:#26404f;
+  --muted:#5d7886;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,63,84,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--text);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;border-radius:12px;}
+a{color:var(--brand-d);text-decoration:none;}
+a:hover{color:var(--accent);}
+ul{margin:0;padding:0;list-style:none;}
+h1,h2,h3,h4{color:var(--ink);line-height:1.35;margin:0 0 .6em;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem;}
+
+/* skip link */
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,250,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.05rem;color:var(--ink);letter-spacing:.5px;}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,var(--accent-l),var(--accent) 55%,var(--brand) 100%);
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+  box-shadow:0 0 0 0 rgba(201,138,46,.45);animation:pulse 3.2s infinite;
+}
+@keyframes pulse{
+  0%{box-shadow:0 0 0 0 rgba(201,138,46,.42);}
+  70%{box-shadow:0 0 0 12px rgba(201,138,46,0);}
+  100%{box-shadow:0 0 0 0 rgba(201,138,46,0);}
+}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--muted);letter-spacing:1px;}
+nav.main{margin-left:auto;}
+nav.main ul{display:flex;gap:.3rem;}
+nav.main a{
+  display:block;padding:.5rem .8rem;border-radius:999px;font-size:.92rem;color:var(--ink-2);
+  transition:background .25s,color .25s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand);color:#fff;outline:none;}
+nav.main a:focus-visible{box-shadow:0 0 0 3px rgba(201,138,46,.55);}
+.burger{
+  display:none;width:2.6rem;height:2.6rem;border:1px solid var(--line);background:#fff;
+  border-radius:12px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.burger span{width:1.15rem;height:2px;background:var(--ink);border-radius:2px;transition:.25s;}
+.burger.open span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.burger.open span:nth-child(2){opacity:0;}
+.burger.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#0a3c4e 0%,#0f6f8c 55%,#1b8fa8 100%);
+  color:#eaf6fa;padding:clamp(3rem,8vw,5.5rem) 0 clamp(3rem,7vw,4.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% -10%;height:60%;
+  background:radial-gradient(ellipse at 50% 100%,rgba(232,180,99,.35),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:2;}
+.hero h1{color:#fff;font-size:clamp(1.85rem,4.6vw,3rem);letter-spacing:1px;margin-bottom:.4em;}
+.hero h1 em{font-style:normal;color:var(--accent-l);}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#d5eaf1;max-width:34em;margin:0 0 1.6rem;}
+.hero .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;text-transform:uppercase;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;color:#fff;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.5rem;border-radius:999px;
+  font-size:.95rem;font-weight:600;border:1px solid transparent;cursor:pointer;
+  transition:transform .2s,box-shadow .2s,background .25s,color .25s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#1d1206;}
+.btn-primary:hover{background:var(--accent-l);transform:translateY(-2px);box-shadow:0 8px 20px rgba(201,138,46,.35);}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);}
+.btn:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(232,180,99,.7);}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:20px;box-shadow:0 22px 50px rgba(0,0,0,.35);}
+.hero-tag{
+  position:absolute;left:-.6rem;bottom:-.9rem;background:#fff;color:var(--ink);
+  padding:.7rem 1.05rem;border-radius:14px;box-shadow:var(--shadow);font-size:.82rem;max-width:15rem;
+}
+.hero-tag strong{display:block;color:var(--brand-d);font-size:1.05rem;}
+
+/* stats strip */
+.stats{background:var(--white);border-bottom:1px solid var(--line);}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0;}
+.stat{text-align:center;padding:.4rem;}
+.stat .num{font-size:clamp(1.4rem,3vw,1.9rem);font-weight:800;color:var(--brand-d);letter-spacing:.5px;}
+.stat .lbl{font-size:.82rem;color:var(--muted);}
+
+/* generic section */
+section{padding:clamp(2.6rem,6vw,4.2rem) 0;}
+.sec-head{max-width:46rem;margin-bottom:2rem;}
+.sec-head .eyebrow{font-size:.78rem;letter-spacing:2.5px;color:var(--accent);font-weight:700;text-transform:uppercase;display:block;margin-bottom:.5rem;}
+.sec-head h2{font-size:clamp(1.5rem,3.2vw,2.05rem);}
+.sec-head p{color:var(--muted);margin:0;}
+.alt{background:var(--paper-2);}
+
+/* pillars grid */
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.25rem;}
+.pillar{
+  background:#fff;border-radius:var(--radius);padding:1.5rem;border:1px solid var(--line);
+  transition:transform .25s,box-shadow .25s,border-color .25s;position:relative;overflow:hidden;
+}
+.pillar::before{
+  content:"";position:absolute;left:0;top:0;width:4px;height:100%;background:linear-gradient(var(--brand),var(--accent));
+  transform:scaleY(0);transform-origin:top;transition:transform .3s;
+}
+.pillar:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand);}
+.pillar:hover::before{transform:scaleY(1);}
+.pillar h3{font-size:1.08rem;margin-bottom:.5rem;}
+.pillar p{font-size:.92rem;color:var(--muted);margin:0;}
+.pillar .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;margin-bottom:.85rem;
+  background:linear-gradient(135deg,#e3f1f6,#cfe7ef);color:var(--brand-d);font-size:1.2rem;
+}
+
+/* courses / filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem;}
+.search-box{
+  flex:1 1 220px;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.45rem .5rem .45rem 1rem;max-width:340px;transition:box-shadow .25s,border-color .25s;
+}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(15,111,140,.15);}
+.search-box input{border:none;outline:none;flex:1;font-family:inherit;font-size:.92rem;background:transparent;color:var(--text);}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.42rem .95rem;
+  font-size:.85rem;cursor:pointer;font-family:inherit;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-d);}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.38rem .95rem;font-size:.85rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-d);}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.hint{font-size:.85rem;color:var(--muted);margin-bottom:1rem;min-height:1.2em;}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.4rem;}
+.card{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;}
+.card .thumb img{width:100%;height:100%;object-fit:cover;border-radius:0;transition:transform .5s;}
+.card:hover .thumb img{transform:scale(1.05);}
+.card .badge{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(10,79,102,.92);color:#fff;
+  font-size:.72rem;padding:.2rem .65rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.02rem;margin-bottom:.45rem;}
+.card-body p{font-size:.88rem;color:var(--muted);margin:0 0 .9rem;flex:1;}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  border-top:1px dashed var(--line);padding-top:.75rem;font-size:.82rem;color:var(--muted);
+}
+.icon-btns{display:flex;gap:.35rem;}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .65rem;
+  font-size:.78rem;color:var(--ink-2);cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:.3rem;
+  transition:.2s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-d);}
+.mini.liked{background:#fdeaea;border-color:#e88;color:#b23a3a;}
+.mini.saved{background:#eaf6ee;border-color:#8ecfa4;color:#1f6b3c;}
+.mini:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(15,111,140,.25);}
+.empty{grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* story / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+.split img{border-radius:20px;box-shadow:var(--shadow);}
+.split .txt p{color:var(--muted);}
+.split ul.checks{margin-top:1rem;display:grid;gap:.6rem;}
+.split ul.checks li{position:relative;padding-left:1.9rem;font-size:.94rem;color:var(--ink-2);}
+.split ul.checks li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.35rem;height:1.35rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:.75rem;display:grid;place-items:center;
+}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.2rem;counter-reset:s;}
+.step{
+  background:#fff;border-radius:var(--radius);padding:1.4rem 1.25rem;border:1px solid var(--line);position:relative;
+  transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.step .no{
+  counter-increment:s;font-size:1.6rem;font-weight:800;color:var(--accent);
+  display:block;margin-bottom:.3rem;font-variant-numeric:tabular-nums;
+}
+.step .no::before{content:"0" counter(s) " / ";font-size:.8rem;color:var(--muted);font-weight:600;}
+.step h3{font-size:1rem;margin-bottom:.4rem;}
+.step p{font-size:.88rem;color:var(--muted);margin:0;}
+
+/* voices */
+.voices{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem;}
+.voice{
+  background:#fff;border-radius:var(--radius);padding:1.4rem;border:1px solid var(--line);
+  position:relative;transition:transform .25s,box-shadow .25s;
+}
+.voice:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.voice .quote{font-size:1.5rem;color:var(--accent-l);font-family:Georgia,serif;line-height:1;}
+.voice p{font-size:.92rem;color:var(--ink-2);margin:.5rem 0 1rem;}
+.voice .who{display:flex;align-items:center;gap:.7rem;}
+.voice .who img{width:2.8rem;height:2.8rem;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--paper-2);}
+.voice .who b{display:block;font-size:.9rem;color:var(--ink);}
+.voice .who span{font-size:.78rem;color:var(--muted);}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem;max-width:56rem;}
+.faq{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq button.q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;font-family:inherit;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq button.q:hover{color:var(--brand-d);}
+.faq button.q .arrow{
+  flex:0 0 auto;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--paper-2);color:var(--brand-d);
+  display:grid;place-items:center;font-size:.85rem;transition:transform .3s,background .3s;
+}
+.faq.open button.q .arrow{transform:rotate(180deg);background:var(--brand);color:#fff;}
+.faq .a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.15rem;}
+.faq.open .a{padding-bottom:1.05rem;}
+.faq .a p{margin:0;font-size:.9rem;color:var(--muted);}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,#0b4f66,#137d99);color:#eaf6fa;border-radius:22px;
+  padding:clamp(1.8rem,4vw,2.8rem);display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;font-size:clamp(1.35rem,2.8vw,1.8rem);}
+.cta-band p{color:#cfe8f1;margin:0;font-size:.95rem;}
+.cta-band .btn-primary{background:var(--accent-l);color:#221605;}
+
+/* footer */
+footer.site{background:#0d2430;color:#a9c2cd;padding:2.6rem 0 1.4rem;margin-top:0;}
+.foot-grid{display:grid;grid-template-columns:1.4fr .8fr .8fr .9fr;gap:1.8rem;}
+footer.site h4{color:#e6f1f6;font-size:.95rem;margin-bottom:.8rem;}
+footer.site a{color:#a9c2cd;font-size:.88rem;}
+footer.site a:hover{color:var(--accent-l);}
+footer.site p,footer.site li{font-size:.88rem;line-height:2;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.82rem;color:#7f9aa6;
+}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);opacity:0;pointer-events:none;
+  background:#0f2f3f;color:#eaf6fa;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);transition:opacity .3s,transform .3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,36,48,.6);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:300;backdrop-filter:blur(3px);
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:420px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  animation:pop .28s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97);}to{opacity:1;transform:none;}}
+.modal h3{margin-bottom:.5rem;}
+.modal p{font-size:.9rem;color:var(--muted);}
+.modal .field{margin:.7rem 0;}
+.modal input,.modal textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.9rem;
+  outline:none;transition:border-color .2s,box-shadow .2s;color:var(--text);
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(15,111,140,.15);}
+.modal .row{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem;}
+.modal .btn{padding:.55rem 1.15rem;font-size:.88rem;}
+
+/* back to top */
+#top-btn{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(15,111,140,.45);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:120;
+}
+#top-btn.show{opacity:1;pointer-events:auto;}
+#top-btn:hover{transform:translateY(-3px);background:var(--brand-d);}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-figure{max-width:560px;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .burger{display:flex;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;box-shadow:0 12px 24px rgba(15,63,84,.08);
+  }
+  nav.main.open{max-height:420px;}
+  nav.main ul{flex-direction:column;gap:0;padding:.5rem .9rem 1rem;}
+  nav.main a{padding:.75rem .9rem;border-radius:12px;}
+  .stats-grid{grid-template-columns:1fr 1fr;gap:1.2rem 0;}
+  .split{grid-template-columns:1fr;}
+  .split figure{order:-1;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:480px){
+  body{font-size:15px;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-tag{position:static;margin-top:1rem;max-width:none;}
+  .btn{width:100%;justify-content:center;}
+  .btn-row{flex-direction:column;}
+  .card-meta{flex-wrap:wrap;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"以法为光",
+  "alternateName":"以法为光沁润人心",
+  "url":"https://www.yifawweiguang.org/",
+  "description":"以法为光沁润人心法治文化传播平台，开展民法典普法宣讲、社区法律服务、青少年法治教育与法律援助资讯传播。",
+  "sameAs":["https://www.yifawweiguang.org/news","https://www.yifawweiguang.org/volunteer"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"法律服务咨询",
+    "telephone":"+86-400-000-0000",
+    "areaServed":"CN",
+    "availableLanguage":"zh-CN"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="以法为光 首页">
+      <span class="mark" aria-hidden="true">法</span>
+      <span>以法为光<small>沁润人心 · 法治文化</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#mission">使命温度</a></li>
+        <li><a href="#courses">普法课堂</a></li>
+        <li><a href="#story">光的来处</a></li>
+        <li><a href="#path">参与路径</a></li>
+        <li><a href="#voices">街巷声音</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <span class="kicker">Year of Community Law 2026</span>
+        <h1>以法为光，<em>沁润人心</em></h1>
+        <p class="lead">法律不只写在条文里，也写在每一次耐心的讲解、每一场邻里间的对话里。我们以“以法为光 沁润人心”为行动信条，把民法典、劳动权益、财产继承、未成年人保护等知识，带到社区院落、校园课堂与企业工位旁，让规则的边界清晰可见，让维权不再遥远。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#courses">进入普法课堂</a>
+          <a class="btn btn-ghost" href="#path">成为志愿讲解员</a>
+        </div>
+      </div>
+      <figure class="hero-figure reveal">
+        <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=900&q=80" alt="法治宣讲现场，讲师在社区活动室为居民讲解民法典合同条款知识" loading="eager" width="900" height="600">
+        <figcaption class="hero-tag">
+          <strong>本月 46 场</strong>
+          社区普法微课堂，覆盖 12 个街道
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="平台数据概览">
+    <div class="wrap stats-grid">
+      <div class="stat"><div class="num">1,280<span aria-hidden="true">+</span></div><div class="lbl">场法治宣讲活动</div></div>
+      <div class="stat"><div class="num">12.6<span aria-hidden="true">万</span></div><div class="lbl">人次法律咨询覆盖</div></div>
+      <div class="stat"><div class="num">740</div><div class="lbl">位志愿讲解员</div></div>
+      <div class="stat"><div class="num">98.2%</div><div class="lbl">居民满意度反馈</div></div>
+    </div>
+  </div>
+
+  <section id="mission">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Our Mission</span>
+        <h2>法治文化的四束光</h2>
+        <p>“以法为光 沁润人心”不是一句口号，而是一套可以落地的传播方法：把抽象规范翻译成日常语言，把单向宣教变成双向交流，把一次讲座变成可持续的法治文化陪伴。</p>
+      </div>
+      <div class="pillars">
+        <article class="pillar reveal">
+          <div class="ico" aria-hidden="true">📘</div>
+          <h3>条文解读，说人话</h3>
+          <p>围绕民法典合同编、婚姻家庭编、继承编等高频章节，用生活场景拆解专业条款，配合图文卡片与短视频，让居民三分钟读懂一个法律要点。</p>
+        </article>
+        <article class="pillar reveal">
+          <div class="ico" aria-hidden="true">🧑‍🏫</div>
+          <h3>校园法治教育</h3>
+          <p>面向中小学生设计“法官叔叔讲故事”“模拟法庭”“未成年人保护情景剧”等课程，把防欺凌、网络安全、家庭监护等内容融入趣味互动。</p>
+        </article>
+        <article class="pillar reveal">
+          <div class="ico" aria-hidden="true">🏬</div>
+          <h3>企业合规微课</h3>
+          <p>聚焦劳动合同、竞业限制、工伤认定、数据合规等企业关注点，为中小微企业和新就业形态劳动者提供可操作的合规清单。</p>
+        </article>
+        <article class="pillar reveal">
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>法律援助与咨询</h3>
+          <p>联合志愿律师与法律顾问团队，定期开放公益咨询时段，为老年人、残障人士、困难家庭提供遗嘱、赡养、消费维权等方向的支持。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses" class="alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Law Classes</span>
+        <h2>普法课堂：按主题找到你的那一课</h2>
+        <p>每一门课程都经过志愿讲师团审核，贴合真实生活场景。可输入关键词快速筛选，也可使用标签按人群与领域浏览。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索课程，如：劳动合同、继承、校园" aria-label="搜索普法课程">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+        <div class="tags" id="tagList" role="group" aria-label="课程标签筛选">
+          <button class="tag active" data-tag="all" type="button">全部</button>
+          <button class="tag" data-tag="社区" type="button">社区</button>
+          <button class="tag" data-tag="校园" type="button">校园</button>
+          <button class="tag" data-tag="职场" type="button">职场</button>
+          <button class="tag" data-tag="家庭" type="button">家庭</button>
+          <button class="tag" data-tag="老年" type="button">老年</button>
+        </div>
+      </div>
+      <p class="hint" id="filterHint" aria-live="polite"></p>
+
+      <div class="cards" id="courseGrid">
+        <article class="card" data-tags="家庭 老年">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1589578527966-fdac0f44566c?auto=format&fit=crop&w=700&q=80" alt="家庭成员围坐讨论遗嘱继承与房产分配的普法讲座场景" loading="lazy" width="700" height="438">
+            <span class="badge">家庭</span>
+          </div>
+          <div class="card-body">
+            <h3>一份遗嘱的暖意：继承编实务</h3>
+            <p>从法定继承顺序、遗嘱形式要件到代书遗嘱与打印遗嘱的效力认定，用真实案例讲清老人最关心的房产与存款安排。</p>
+            <div class="card-meta">
+              <span>讲师：陈砚秋</span>
+              <div class="icon-btns">
+                <button class="mini like" type="button" data-count="128">👍 <span>128</span></button>
+                <button class="mini save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="职场">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=80" alt="企业员工参加劳动权益普法微课，讲师讲解劳动合同条款" loading="lazy" width="700" height="438">
+            <span class="badge">职场</span>
+          </div>
+          <div class="card-body">
+            <h3>签合同前，先看这五条</h3>
+            <p>针对劳动合同签订、试用期约定、加班费计算、竞业限制与经济补偿等高频争议点，给出可核对的清单式要点。</p>
+            <div class="card-meta">
+              <span>讲师：沈知言</span>
+              <div class="icon-btns">
+                <button class="mini like" type="button" data-count="96">👍 <span>96</span></button>
+                <button class="mini save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="校园">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=80" alt="校园法治教育课堂，学生们在模拟法庭活动中扮演角色" loading="lazy" width="700" height="438">
+            <span class="badge">校园</span>
+          </div>
+          <div class="card-body">
+            <h3>小小法庭：未成年人保护情景课</h3>
+            <p>以校园欺凌、网络打赏、隐私保护为主题，通过角色扮演让学生理解责任边界，学会求助与自我保护。</p>
+            <div class="card-meta">
+              <span>讲师：许清和</span>
+              <div class="icon-btns">
+                <button class="mini like" type="button" data-count="152">👍 <span>152</span></button>
+                <button class="mini save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="社区">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=700&q=80" alt="社区法律服务台前，志愿律师为居民提供面对面法律咨询" loading="lazy" width="700" height="438">
+            <span class="badge">社区</span>
+          </div>
+          <div class="card-body">
+            <h3>楼上漏水谁来修：相邻关系入门</h3>
+            <p>以邻里纠纷为例，讲解相邻关系、物业服务合同与损害赔偿的处理顺序，给出协商、调解与诉讼的路径建议。</p>
+            <div class="card-meta">
+              <span>讲师：林可行</span>
+              <div class="icon-btns">
+                <button class="mini like" type="button" data-count="74">👍 <span>74</span></button>
+                <button class="mini save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="职场 社区">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=80" alt="新就业形态劳动者在法治文化驿站参加权益保障讲座" loading="lazy" width="700" height="438">
+            <span class="badge">职场</span>
+          </div>
+          <div class="card-body">
+            <h3>跑单路上的权益：新就业形态保障</h3>
+            <p>面向外卖骑手、网约车司机与灵活就业人员，讲述平台用工关系认定、职业伤害保障与争议解决渠道。</p>
+            <div class="card-meta">
+              <span>讲师：周亦弘</span>
+              <div class="icon-btns">
+                <button class="mini like" type="button" data-count="61">👍 <span>61</span></button>
+                <button class="mini save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="老年 社区">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=80" alt="老年居民在社区活动室学习防范养老诈骗法律知识" loading="lazy" width="700" height="438">
+            <span class="badge">老年</span>
+          </div>
+          <div class="card-body">
+            <h3>守住养老钱袋子：反诈与消费维权</h3>
+            <p>梳理保健品推销、投资养老项目、冒充客服等常见套路，明确举证要点与投诉举报渠道，帮助老人做出理性判断。</p>
+            <div class="card-meta">
+              <span>讲师：苏明蕙</span>
+              <div class="icon-btns">
+                <button class="mini like" type="button" data-count="113">👍 <span>113</span></button>
+                <button class="mini save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap split">
+      <div class="txt reveal">
+        <span class="eyebrow" style="font-size:.78rem;letter-spacing:2.5px;color:#c98a2e;font-weight:700;">Origin</span>
+        <h2>这束光，从一间小小的调解室亮起来</h2>
+        <p>2019 年冬天，几位律师、社区工作者与高校学生志愿者在一间不足二十平方米的调解室里，第一次尝试把法律条文讲成“家长里短”。那时大家发现，很多纠纷并非源于恶意，而是源于信息不对称——不知道自己的权利在哪里，也不知道该向谁求助。</p>
+        <p>“以法为光 沁润人心”的理念由此成型：光的特点是清楚、温暖、可持续。我们不做居高临下的宣教，而用耐心与专业，逐字逐句把规则讲清楚，让人听完之后，心里那盏灯亮起来。</p>
+        <ul class="checks">
+          <li>每月固定开放 4 个公益咨询时段，预约即来</li>
+          <li>所有课程讲义由执业律师与法学教师双人审核</li>
+          <li>为老年人提供方言讲解与大字版法律手册</li>
+          <li>校园课程配套家长沟通指南，避免“只讲一半”</li>
+        </ul>
+      </div>
+      <figure class="reveal">
+        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80" alt="法治文化工作室团队围桌研讨普法课程内容与案例素材" loading="lazy" width="800" height="533">
+      </figure>
+    </div>
+  </section>
+
+  <section id="path" class="alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Get Involved</span>
+        <h2>参与路径：四个步骤走上讲台</h2>
+        <p>无论你是法律从业者、教师、社工还是普通居民，只要愿意把规则讲给身边人听，都可以加入“以法为光”的传递队伍。</p>
+      </div>
+      <div class="steps">
+        <article class="step reveal">
+          <span class="no" aria-hidden="true"></span>
+          <h3>登记意向</h3>
+          <p>填写专业背景与可投入时间，系统会根据你所处社区或学校匹配就近的宣讲点位。</p>
+        </article>
+        <article class="step reveal">
+          <span class="no" aria-hidden="true"></span>
+          <h3>课程共备</h3>
+          <p>参与月度备课会，领取标准化课件模板与案例素材库，讲师团提供一对一讲稿打磨。</p>
+        </article>
+        <article class="step reveal">
+          <span class="no" aria-hidden="true"></span>
+          <h3>试讲磨课</h3>
+          <p>在小范围试讲后收集听众反馈，调整语言难度、案例密度与互动节奏，确保讲得懂、记得住。</p>
+        </article>
+        <article class="step reveal">
+          <span class="no" aria-hidden="true"></span>
+          <h3>落地宣讲</h3>
+          <p>走进社区、校园与企业开展正式课程，课后收集疑问清单，形成下一轮内容迭代的输入。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Voices</span>
+        <h2>街巷里的声音</h2>
+        <p>法治文化真正的检验场不在讲台上，而在听众回家后的那一次对话里。</p>
+      </div>
+      <div class="voices">
+        <article class="voice reveal">
+          <div class="quote" aria-hidden="true">“</div>
+          <p>听完继承编那堂课，我和妹妹把父亲的存款和房子安排摊开聊了一次，那些原本说不出口的话，终于有了依据去说。法律像一盏灯，把模糊的地方照亮了。</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&q=80" alt="社区居民王阿姨的肖像" loading="lazy" width="160" height="160">
+            <div><b>王阿姨</b><span>梧桐街道居民 · 68 岁</span></div>
+          </div>
+        </article>
+        <article class="voice reveal">
+          <div class="quote" aria-hidden="true">“</div>
+          <p>模拟法庭结束后，班里讨论欺凌问题的气氛完全变了。孩子们开始明白“起哄”也是一种伤害，这种变化比任何一次说教都有效。</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=80" alt="中学班主任李老师的肖像" loading="lazy" width="160" height="160">
+            <div><b>李老师</b><span>市第三中学 · 班主任</span></div>
+          </div>
+        </article>
+        <article class="voice reveal">
+          <div class="quote" aria-hidden="true">“</div>
+          <p>作为志愿讲解员，我最大的收获是学会了把条文翻译成生活。以法为光，沁润人心，说的其实就是耐心这两个字。</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=160&q=80" alt="志愿讲解员何明的肖像" loading="lazy" width="160" height="160">
+            <div><b>何明</b><span>志愿讲解员 · 执业律师</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见疑问</h2>
+        <p>关于课程预约、公益咨询与志愿参与，这里先回答你最常问的几件事。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq">
+          <button class="q" type="button" aria-expanded="false">参加普法课堂需要付费吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="a"><p>面向社区居民、学生与老年群体的公开课程全部免费。部分企业定制化合规培训会收取用于覆盖讲师与场地的成本费用，具体标准会在预约确认时公开说明，不设隐性收费。</p></div>
+        </div>
+        <div class="faq">
+          <button class="q" type="button" aria-expanded="false">公益法律咨询能解决我的具体纠纷吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="a"><p>咨询以解答法律疑问、梳理维权路径与告知举证要点为主，不替代正式委托代理。若涉及诉讼、仲裁，我们可协助对接法律援助机构或推荐专业律师，并提供材料准备清单。</p></div>
+        </div>
+        <div class="faq">
+          <button class="q" type="button" aria-expanded="false">非法律专业背景可以成为志愿讲解员吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="a"><p>可以。讲师团欢迎教师、社工、社区工作者与热心居民加入，我们提供标准化课件、案例素材与试讲辅导。涉及专业判断较强的课程，将由执业律师与志愿讲解员搭档完成。</p></div>
+        </div>
+        <div class="faq">
+          <button class="q" type="button" aria-expanded="false">如何把课程带到我们社区或学校？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="a"><p>拨打服务热线或通过页面底部的投稿入口提交申请，注明场地、人数规模与希望覆盖的主题。我们通常在五个工作日内回复排期，并提前提供课程大纲供沟通确认。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h2>把“以法为光 沁润人心”带到你的身边</h2>
+          <p>无论是一次三十分钟的课间分享，还是一场覆盖整个社区的法治文化周，我们都可以共同策划。提交需求，让规则被更多人读懂。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="openModal" type="button">提交课程与咨询需求</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <h4>以法为光</h4>
+      <p>“以法为光 沁润人心”法治文化传播平台，致力于把民法典普法、社区法律服务、青少年法治教育与法律援助资讯，以温暖且专业的方式送达日常生活的每个角落。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#mission">使命温度</a></li>
+        <li><a href="#courses">普法课堂</a></li>
+        <li><a href="#story">光的来处</a></li>
+        <li><a href="#path">参与路径</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>服务内容</h4>
+      <ul>
+        <li><a href="#courses">民法典普法宣讲</a></li>
+        <li><a href="#courses">校园法治教育</a></li>
+        <li><a href="#faq">公益法律咨询</a></li>
+        <li><a href="#path">志愿讲解员招募</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系我们</h4>
+      <ul>
+        <li>服务热线：400-000-0000</li>
+        <li>邮箱：hello@yifawweiguang.org</li>
+        <li>开放时间：周一至周六 9:00–18:00</li>
+        <li>地址：市民法治文化中心三层</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 以法为光 · 沁润人心法治文化传播平台</span>
+    <span>让每一条规则，都被温柔而清楚地讲述</span>
+  </div>
+</footer>
+
+<button id="top-btn" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交课程与咨询需求</h3>
+    <p>请留下联系方式与希望开展的主题，我们将在五个工作日内回复排期。</p>
+    <div class="field">
+      <input type="text" id="mName" placeholder="您的称呼（如：李老师 / 王社工）" aria-label="您的称呼">
+    </div>
+    <div class="field">
+      <input type="text" id="mContact" placeholder="联系方式（手机号或邮箱）" aria-label="联系方式">
+    </div>
+    <div class="field">
+      <textarea id="mNote" rows="3" placeholder="希望覆盖的主题与大致时间（如：继承编 · 3月中旬 · 约40人）" aria-label="需求说明"></textarea>
+    </div>
+    <div class="row">
+      <button class="btn btn-ghost" id="cancelModal" type="button" style="color:#26404f;border-color:#cfdfe7;background:#fff;">取消</button>
+      <button class="btn btn-primary" id="submitModal" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  if(burger && nav){
+    burger.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      burger.classList.toggle('open', open);
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        if(window.innerWidth <= 768){
+          nav.classList.remove('open');
+          burger.classList.remove('open');
+          burger.setAttribute('aria-expanded','false');
+        }
+      });
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var grid = document.getElementById('courseGrid');
+  var cards = grid ? Array.prototype.slice.call(grid.querySelectorAll('.card')) : [];
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('#tagList .tag'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var hint = document.getElementById('filterHint');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var text = card.textContent.toLowerCase();
+      var tagOK = (activeTag === 'all') || tags.indexOf(activeTag) > -1;
+      var kwOK = (!kw) || text.indexOf(kw) > -1;
+      var visible = tagOK && kwOK;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    var oldEmpty = grid.querySelector('.empty');
+    if(oldEmpty) oldEmpty.remove();
+    if(shown === 0 && grid){
+      var d = document.createElement('div');
+      d.className = 'empty';
+      d.textContent = '没有找到匹配的课程，试试“劳动”“继承”“校园”等关键词，或切换其他标签。';
+      grid.appendChild(d);
+    }
+    if(hint){
+      if(kw || activeTag !== 'all'){
+        hint.textContent = '当前共筛选出 ' + shown + ' 门课程' + (kw ? '，关键词「' + searchInput.value.trim() + '」' : '') + '。';
+      } else {
+        hint.textContent = '';
+      }
+    }
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  if(searchBtn){
+    searchBtn.addEventListener('click', applyFilter);
+  }
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+    });
+  }
+
+  /* ---------- 点赞 & 收藏 ---------- */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(span){
+        span.textContent = liked ? (base + 1) : base;
+      }
+      if(liked){
+        btn.firstChild.textContent = '❤ ';
+        showToast('已为这门课程点赞，感谢你的认可');
+      } else {
+        btn.firstChild.textContent = '👍 ';
+        showToast('已取消点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹，稍后可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ 手风琴 ---------- */
+  document.querySelectorAll('.faq').forEach(function(item){
+    var q = item.querySelector('.q');
+    var a = item.querySelector('.a');
+    if(!q || !a) return;
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq.open').forEach(function(o){
+        o.classList.remove('open');
+        var oq = o.querySelector('.q');
+        var oa = o.querySelector('.a');
+        if(oq) oq.setAttribute('aria-expanded','false');
+        if(oa) oa.style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 40 + 'px';
+      }
+    });
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var mask = document.getElementById('modalMask');
+  var openModal = document.getElementById('openModal');
+  var cancelModal = document.getElementById('cancelModal');
+  var submitModal = document.getElementById('submitModal');
+
+  function openM(){
+    if(!mask) return;
+    mask.classList.add('show');
+    setTimeout(function(){ var f = document.getElementById('mName'); if(f) f.focus(); }, 120);
+  }
+  function closeM(){
+    if(!mask) return;
+    mask.classList.remove('show');
+  }
+  if(openModal) openModal.addEventListener('click', openM);
+  if(cancelModal) cancelModal.addEventListener('click', closeM);
+  if(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) closeM();
+    });
+  }
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeM();
+  });
+  if(submitModal){
+    submitModal.addEventListener('click', function(){
+      var name = (document.getElementById('mName').value || '').trim();
+      var contact = (document.getElementById('mContact').value || '').trim();
+      if(!name || !contact){
+        showToast('请填写称呼与联系方式后再提交');
+        return;
+      }
+      closeM();
+      showToast('已收到你的需求，我们将在五个工作日内与你联系');
+      document.getElementById('mName').value = '';
+      document.getElementById('mContact').value = '';
+      document.getElementById('mNote').value = '';
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var topBtn = document.getElementById('top-btn');
+  window.addEventListener('scroll', function(){
+    if(!topBtn) return;
+    if(window.scrollY > 480){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  }, {passive:true});
+  if(topBtn){
+    topBtn.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* ---------- 滚动显现 ---------- */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
